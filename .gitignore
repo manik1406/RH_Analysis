@@ -1,0 +1,84 @@
+# Game client binaries
+*.pck
+*.exe
+*.dll
+*.dat
+*.ico
+*.ocx
+
+# Archives
+*.7z
+*.rar
+*.zip
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+
+# Game binary formats (encrypted/proprietary)
+*.rh
+*.mip
+*.luc
+*.cs3
+
+# Game asset directories (large binary assets)
+RH Client (RustyHeartenstein) 04292025/gameclient/000.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/001.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/002.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/003.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/004.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/005.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/006.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/007.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/008.pck
+RH Client (RustyHeartenstein) 04292025/gameclient/009.pck
+
+# Server executable directories
+RH Server (RustyHeartenstein) 04292025/Server/Character/
+RH Server (RustyHeartenstein) 04292025/Server/Effect/
+RH Server (RustyHeartenstein) 04292025/Server/Eventscene/
+RH Server (RustyHeartenstein) 04292025/Server/Item/
+RH Server (RustyHeartenstein) 04292025/Server/Map/
+RH Server (RustyHeartenstein) 04292025/Server/Object/
+RH Server (RustyHeartenstein) 04292025/Server/UI/
+RH Server (RustyHeartenstein) 04292025/Server/DebugModel/
+RH Server (RustyHeartenstein) 04292025/Server/Log_Patch/
+RH Server (RustyHeartenstein) 04292025/Server/PWE/
+RH Server (RustyHeartenstein) 04292025/Server/2013_03_01/
+
+# Server binaries
+RH Server (RustyHeartenstein) 04292025/RH Server Manager.exe
+
+# GMTOOL binary components
+RH Server (RustyHeartenstein) 04292025/GMTOOL/Admin/COM_Graph(0)/prjGraph.dll
+RH Server (RustyHeartenstein) 04292025/GMTOOL/Admin/COM_Graph(0)/BMP2GIF.OCX
+
+# DB backup binaries (keep .sql, exclude .bak)
+RH Server (RustyHeartenstein) 04292025/DB Backup/RustyHearts_Backup_20250429175454/
+
+# Toolkit binaries (keep source zip, exclude pre-built)
+Toolkit/RustyHearts-Toolkit-Framework-Dependent.zip
+Toolkit/RustyHearts-Toolkit-SelfContained.zip
+
+# Images
+*.jpg
+*.png
+*.bmp
+*.gif
+
+# node_modules
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Environment (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"\nimport json, sys\ndata = json.load(sys.stdin)\nfp = data.get('tool_input', {}).get('file_path', '')\nimport os; base = os.path.basename(fp)\nif base == '.env' or base.startswith('.env.'):\n    print(json.dumps({'decision': 'block', 'reason': '.env is protected — edit manually outside Claude'}))\n\""
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"\nimport json, sys\ndata = json.load(sys.stdin)\nfp = data.get('tool_input', {}).get('file_path', '')\nif any(fp.endswith(ext) for ext in ['.exe', '.dll', '.mdf', '.ldf', '.bak', '.pck', '.rh', '.mip', '.luc']):\n    print(json.dumps({'decision': 'block', 'reason': f'Binary/DB file {fp} cannot be edited by Claude — use appropriate tool'}))\n\""
+          }
+        ]
+      }
+    ]
+  }
+}
